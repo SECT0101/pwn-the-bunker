@@ -4,6 +4,8 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/sect0101)
 
+<p align="center"><img src="docs/hero.gif" width="720" alt="Pwn the Bunker in motion: the title, robots in the guard room, a guard in the server halls, Sharky in the tunnels, and the fight with Evil Twin"></p>
+
 Evil Twin has locked up the team in his bunker. Play **Tac-Pine**, break out **Sharky**, the **Turtle** and **NUTZ**, and take the bunker back. Everyone you free helps you from then on. An original game with its own levels, art and sounds. It never touches a radio.
 
 > **Version 1.0.0.** Four levels, a boss fight, three difficulties and an ending. All four levels were played on a real Pager before release.
@@ -15,6 +17,15 @@ Evil Twin has locked up the team in his bunker. Play **Tac-Pine**, break out **S
 | Payload | Category | Description |
 |---|---|---|
 | [PwnTheBunker](library/user/games/PwnTheBunker) | user / games | First-person 3D game: keycards, secret rooms, robots, drones, guards, jammer antennas and a boss fight |
+
+## In action
+
+| | |
+|:---:|:---:|
+| ![Two robots and a drone attack in the guard room and are shot down one by one](docs/robots.gif)<br>Level 1: the guard room | ![A red guard walks up between the server racks, fires, and goes down, then a drone attacks](docs/guard.gif)<br>Level 2: guards take more hits |
+| ![The jammer is down, so Sharky answers the call and charges ahead, then two robots attack](docs/sharky.gif)<br>Level 3: jammer down, Sharky is back | ![Evil Twin fires from behind his blue shield, NUTZ brings a health case and Sharky breaks the shield](docs/evil-twin.gif)<br>Level 4: Evil Twin and his shield |
+
+Recorded on a PC straight from the game with the sharpest detail setting (200 rays), at the game's own speed and ten pictures a second. The test player from `tools` has the buttons.
 
 ## Screenshots
 
